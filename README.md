@@ -75,8 +75,12 @@ La contraseña y la contraseña maestra se escriben sin eco. La pantalla se limp
 │   ├── shamir.py      # reparto de secretos de Shamir (campo primo 2^521 - 1)
 │   ├── storage.py     # lectura y guardado atómico del JSON
 │   └── vault.py       # lógica de la bóveda: sobre, entradas, recuperación
+│ 
+├── scripts/           # verificación y mediciones para el informe  
+│ 
 ├── .gitignore
 ├── .python-version
+├── INFORME.md
 ├── pyproject.toml
 ├── README.md
 └── uv.lock
